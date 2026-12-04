@@ -1487,7 +1487,8 @@
         "vurguText": "var(--mx-site-primary, #2563eb)",
         "logoH": "44px",
         "bgcolor": "var(--mx-site-primary, #2563eb)",
-        "color": "var(--mx-site-primary-contrast, #ffffff)"
+        "color": "var(--mx-site-primary-contrast, #ffffff)",
+        "logoimg": ""
       },
       "data": [],
       "id": "tk2foe",
@@ -2518,7 +2519,11 @@
       "desing": {
         "max": "1200px",
         "bgcolor": "var(--mx-site-bg, #ffffff)",
-        "text": "var(--mx-site-text, #111318)",
+        "text": {
+          "tr": "Önce konuşur, sonra planlar, en son çekerim. Bu sitedeki rezervasyon formu demodur.",
+          "en": "I talk first, plan next and shoot last. The booking form on this site is a demo.",
+          "ar": "أتحدث أولًا ثم أخطّط ثم أصوّر. نموذج الحجز في هذا الموقع تجريبي."
+        },
         "btn1Url": "cekim-rezervasyon",
         "btn2Url": "hakkimda",
         "number": "903420000000",
@@ -3417,7 +3422,7 @@
       "name": "SSS Çip Filtre — konu çipleriyle tek grup",
       "desing": {
         "max": "900px",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-bg, #ffffff)",
         "accent": "var(--mx-site-primary, #2563eb)",
         "accentText": "var(--mx-site-primary-contrast, #ffffff)",
         "linecolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 18%, transparent)",
@@ -3896,6 +3901,153 @@
           "tr": "Randevu talebi\nTarih: {date}\nZaman: {part}\nAd: {name}\nTelefon: {phone}\nE-posta: {email}\nNot: {note}",
           "en": "Booking request\nDate: {date}\nTime: {part}\nName: {name}\nPhone: {phone}\nE-mail: {email}\nNote: {note}",
           "ar": "طلب حجز\nالتاريخ: {date}\nالوقت: {part}\nالاسم: {name}\nالهاتف: {phone}\nالبريد: {email}\nملاحظة: {note}"
+        },
+        "mode": "randevu",
+        "demo": true,
+        "location": {
+          "tr": "Sanat Sokak No: 3, Şahinbey, Gaziantep (kurgusal adres)",
+          "en": "3 Sanat Street, Sahinbey, Gaziantep (fictional address)",
+          "ar": "شارع الفن رقم 3، شاهين بي، غازي عنتاب (عنوان افتراضي)"
+        },
+        "badge": {
+          "tr": "Çekim rezervasyonu",
+          "en": "Shoot booking",
+          "ar": "حجز جلسة تصوير"
+        },
+        "kvkk": {
+          "text": {
+            "tr": "Kişisel verilerimin bu rezervasyon talebi için işlenmesine ilişkin aydınlatma metnini okudum.",
+            "en": "I have read the privacy notice on how my personal data is processed for this booking request.",
+            "ar": "لقد قرأتُ إشعار الخصوصية المتعلق بمعالجة بياناتي الشخصية لطلب الحجز هذا."
+          },
+          "href": "kisiselveriler"
+        },
+        "services": [
+          {
+            "id": "portre",
+            "name": {
+              "tr": "Portre çekimi",
+              "en": "Portrait session",
+              "ar": "جلسة بورتريه"
+            },
+            "duration": 60,
+            "price": 3900
+          },
+          {
+            "id": "aile",
+            "name": {
+              "tr": "Aile ve çift çekimi",
+              "en": "Family or couple session",
+              "ar": "جلسة عائلة أو أزواج"
+            },
+            "duration": 180,
+            "price": 7400
+          },
+          {
+            "id": "urun",
+            "name": {
+              "tr": "Ürün ve katalog çekimi",
+              "en": "Product and catalogue shoot",
+              "ar": "تصوير منتجات وكتالوج"
+            },
+            "duration": 120,
+            "price": 7400
+          },
+          {
+            "id": "mimari",
+            "name": {
+              "tr": "Mimari ve iç mekân",
+              "en": "Architecture and interiors",
+              "ar": "العمارة والتصميم الداخلي"
+            },
+            "duration": 240,
+            "price": 13500
+          },
+          {
+            "id": "etkinlik",
+            "name": {
+              "tr": "Etkinlik ve davet",
+              "en": "Event or gathering",
+              "ar": "فعالية أو مناسبة"
+            },
+            "duration": 180
+          }
+        ],
+        "staff": [
+          {
+            "id": "kerem",
+            "name": {
+              "tr": "Kerem Aslan",
+              "en": "Kerem Aslan",
+              "ar": "كرم أصلان"
+            },
+            "role": {
+              "tr": "Baş fotoğrafçı",
+              "en": "Lead photographer",
+              "ar": "المصوّر الرئيسي"
+            },
+            "services": [
+              "portre",
+              "aile",
+              "etkinlik",
+              "mimari"
+            ]
+          },
+          {
+            "id": "ayse",
+            "name": {
+              "tr": "Ayşe Berk",
+              "en": "Ayse Berk",
+              "ar": "عائشة بيرك"
+            },
+            "role": {
+              "tr": "Ürün ve iç mekân fotoğrafçısı",
+              "en": "Product and interior photographer",
+              "ar": "مصوّرة المنتجات والتصميم الداخلي"
+            },
+            "services": [
+              "urun",
+              "mimari",
+              "portre"
+            ]
+          }
+        ],
+        "ui": {
+          "doneTitle_randevu": {
+            "tr": "Rezervasyon talebiniz hazır",
+            "en": "Your booking request is ready",
+            "ar": "طلب حجزك جاهز"
+          },
+          "newBooking_randevu": {
+            "tr": "Yeni rezervasyon",
+            "en": "New booking",
+            "ar": "حجز جديد"
+          },
+          "myTitle_randevu": {
+            "tr": "Rezervasyonlarım",
+            "en": "My bookings",
+            "ar": "حجوزاتي"
+          },
+          "svcFallback_randevu": {
+            "tr": "Çekim",
+            "en": "Shoot",
+            "ar": "جلسة تصوير"
+          },
+          "msg_randevu_head": {
+            "tr": "Merhaba, {name} adına {date} saat {time} için {service} çekimi ayırtmak istiyorum.",
+            "en": "Hello, I would like to book a {service} shoot on {date} at {time} under the name {name}.",
+            "ar": "مرحبًا، أودّ حجز جلسة {service} يوم {date} الساعة {time} باسم {name}."
+          },
+          "mailSubject_randevu": {
+            "tr": "Çekim rezervasyon talebi – {name}",
+            "en": "Shoot booking request – {name}",
+            "ar": "طلب حجز جلسة تصوير – {name}"
+          },
+          "icsSummary_randevu": {
+            "tr": "Çekim: {service}",
+            "en": "Shoot: {service}",
+            "ar": "جلسة تصوير: {service}"
+          }
         }
       },
       "id": "zhu0az",
@@ -3914,7 +4066,7 @@
       "local": "body",
       "desing": {
         "img": "portfolyo-galeri-6.webp",
-        "bgcolor": "var(--mx-site-surface, #f6f7f9)",
+        "bgcolor": "var(--mx-site-surface-2, #ececea)",
         "stil": "yuzen-gorsel",
         "name": {
           "tr": "Kerem Aslan · Atölye Mono",
