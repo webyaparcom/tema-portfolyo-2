@@ -1,7 +1,7 @@
 {
   "name": "Atölye Mono",
   "short_name": "Atölye Mono",
-  "description": "Atölye Mono: Gaziantep merkezli kurgusal fotoğraf stüdyosu. Portre, sokak, mimari ve ürün fotoğrafçılığı; çekim paketleri ve çevrimiçi rezervasyon. (Demo site)",
+  "description": "Atölye Mono: Gaziantep merkezli kurgusal fotoğraf stüdyosu. Portre, sokak, mimari ve ürün fotoğrafçılığı; çekim paketleri ve çevrimiçi rezervasyon. ()",
   "start_url": "/tr/",
   "scope": "/",
   "display": "standalone",

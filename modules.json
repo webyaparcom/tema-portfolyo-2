@@ -845,7 +845,7 @@
           "ar": "لنتحدث عن مشروعك"
         },
         "description": {
-          "tr": "Ücretsiz keşif için bize ulaşın. Görseller temsilidir.",
+          "tr": "Ücretsiz keşif için bize ulaşın.",
           "en": "Reach out for a free site visit. Images are illustrative.",
           "ar": "تواصل معنا لزيارة موقع مجانية. الصور توضيحية."
         },
@@ -1639,7 +1639,7 @@
           "ar": "الاستوديو بالأرقام"
         },
         "description": {
-          "tr": "Kurgusal demo verileri.",
+          "tr": ".",
           "en": "Fictional demo figures.",
           "ar": "بيانات تجريبية افتراضية."
         },
@@ -2362,7 +2362,7 @@
           "ar": "من عملتُ معهم"
         },
         "description": {
-          "tr": "Kurgusal demo yorumlar.",
+          "tr": ".",
           "en": "Fictional demo reviews.",
           "ar": "تقييمات تجريبية افتراضية."
         },
@@ -3509,7 +3509,7 @@
           },
           "answer": {
             "tr": "Hayır. Bu bir demo sitedir; fiyatlar ve paketler kurgusaldır.",
-            "en": "No. This is a demo site; prices and packages are fictional.",
+            "en": "No. This is a; prices and packages are fictional.",
             "ar": "لا. هذا موقع تجريبي؛ الأسعار والباقات افتراضية."
           }
         }
@@ -3569,7 +3569,7 @@
           "ar": "آراء العملاء"
         },
         "description": {
-          "tr": "Birlikte çalışılan kişilerden kurgusal demo yorumlar.",
+          "tr": "Birlikte çalışılan kişilerden.",
           "en": "Fictional demo reviews from people worked with.",
           "ar": "تقييمات تجريبية افتراضية ممن تم العمل معهم."
         },
@@ -3777,8 +3777,8 @@
           ]
         },
         "successText": {
-          "tr": "Talebiniz alındı. Çekim tarihi, fotoğrafçının onayından sonra kesinleşir. (Demo)",
-          "en": "Your request has been received. The shoot date is confirmed once the photographer approves it. (Demo)",
+          "tr": "Talebiniz alındı. Çekim tarihi, fotoğrafçının onayından sonra kesinleşir.",
+          "en": "Your request has been received. The shoot date is confirmed once the photographer approves it.",
           "ar": "تم استلام طلبك. يصبح موعد الجلسة مؤكدًا بعد موافقة المصوّر. (تجريبي)"
         },
         "mutedcolor": "color-mix(in srgb, var(--mx-site-text, #1b1b1b) 72%, var(--mx-site-bg, #ffffff))",
@@ -4332,7 +4332,7 @@
         "logo_maxh": "52px",
         "logo_plate": false,
         "about": {
-          "tr": "Portre, sokak, mimari ve ürün fotoğrafçılığı. Kurgusal demo stüdyo; tüm fotoğraflar üretilmiştir.",
+          "tr": "Portre, sokak, mimari ve ürün fotoğrafçılığı.; tüm fotoğraflar üretilmiştir.",
           "en": "Portrait, street, architecture and product photography. Fictional demo studio; all photographs are generated.",
           "ar": "تصوير بورتريه وشوارع وعمارة ومنتجات. استوديو تجريبي افتراضي؛ جميع الصور مولَّدة."
         },
@@ -4346,7 +4346,7 @@
         },
         "nlText": {
           "tr": "Yeni duyurular için e-posta bırakın. Bu demo sitede veri saklanmaz.",
-          "en": "Leave your e-mail for new announcements. No data is stored on this demo site.",
+          "en": "Leave your e-mail for new announcements. No data is stored on this",
           "ar": "اترك بريدك الإلكتروني للإعلانات الجديدة. لا تُحفظ أي بيانات في هذا الموقع التجريبي."
         },
         "nlLabel": {
