@@ -6,8 +6,8 @@
     "ar": "حجز جلسة"
   },
   "description": {
-    "tr": "Çekim türü, fotoğrafçı, gün ve saat seçerek rezervasyon (demo).",
-    "en": "Book by choosing the type of shoot, photographer, day and time (demo).",
+    "tr": "Çekim türü, fotoğrafçı, gün ve saat seçerek rezervasyon.",
+    "en": "Book by choosing the type of shoot, photographer, day and time.",
     "ar": "احجز باختيار نوع الجلسة والمصوّر واليوم والوقت (تجريبي)."
   },
   "keyword": {
